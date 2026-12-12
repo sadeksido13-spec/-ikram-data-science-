@@ -1,0 +1,31 @@
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Create data using NumPy
+data = np.array([10, 20, 30, 40, 50])
+
+# Create a DataFrame using Pandas
+df = pd.DataFrame({
+    "Values": data
+})
+
+# Display the data
+print(df)
+
+# Calculate the average
+print("Mean:", np.mean(data))
+
+# Visualize data using Matplotlib
+plt.plot(df["Values"], marker="o")
+plt.title("Data Visualization")
+plt.xlabel("Index")
+plt.ylabel("Values")
+plt.show()
+
+# Visualize data using Seaborn
+sns.histplot(data, kde=True)
+plt.title("Distribution of Values")
+plt.show()
